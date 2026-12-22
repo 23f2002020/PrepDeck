@@ -8,8 +8,7 @@ questions from the uploaded course notes.
 
 ## Live demo
 
-> **Live demo:** _coming soon — deploy to Railway (steps below) and replace
-> this line with your public URL, e.g. `https://prepdeck.up.railway.app`._
+> **[Live Demo](https://prepdeck.up.railway.app)**
 >
 > Demo accounts: create a student account from the Sign up page. Admin/teacher
 > access is created from the `ADMIN_EMAIL` / `ADMIN_PASSWORD` environment
