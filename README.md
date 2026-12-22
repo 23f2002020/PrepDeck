@@ -8,7 +8,7 @@ questions from the uploaded course notes.
 
 ## Live demo
 
-> **[Live Demo](https://prepdeck.up.railway.app)**
+> **[Live Demo](https://prepdeck-production-32a62f16.up.railway.app)**
 >
 > Demo accounts: create a student account from the Sign up page. Admin/teacher
 > access is created from the `ADMIN_EMAIL` / `ADMIN_PASSWORD` environment
