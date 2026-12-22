@@ -1,0 +1,1 @@
+{"name":"quiz-master","version":"1.0.0","main":"main.js","description":"Quiz Master desktop","author":"BMS","scripts":{"dist":"electron-builder --publish never"},"devDependencies":{"electron":"^38.0.0","electron-builder":"^26.0.0"},"build":{"appId":"in.bms.quizmaster","productName":"Prepdeck","files":["main.js","config.json"],"mac":{"target":"dmg"},"win":{"target":"nsis"}}}

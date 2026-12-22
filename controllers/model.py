@@ -3,6 +3,18 @@ from datetime import date, datetime, timedelta
 
 db = SQLAlchemy()
 
+def create_all_safe():
+    """db.create_all() that survives multiple gunicorn workers booting at
+    once: if another worker created a table first, that is success, not
+    a crash."""
+    from sqlalchemy.exc import OperationalError
+    try:
+        db.create_all()
+    except OperationalError as e:
+        db.session.rollback()
+        if 'already exists' not in str(e):
+            raise
+
 class User_Info(db.Model):
     __tablename__ = 'user_info'
     id = db.Column(db.Integer, primary_key=True)
